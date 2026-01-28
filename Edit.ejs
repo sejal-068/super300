@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit list</title>
+</head>
+<body>
+    <h1>Edit Your List</h1>
+    <form  method="post" action="/">
+    <% for(item of todos) { %>
+    <p>id : <%=item.todoId%></p>
+    
+  <textarea row="10" cols="35"><%=item.description%></textarea>
+<% } %>
+</form>
+</body> 
+</html>
